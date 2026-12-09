@@ -2120,3 +2120,18 @@ ghcr.io/nathanw1014/strix-halo-llamacpp@sha256:ad4eaf7e8ec61dc341b82b85c9d1a9feb
 -fa on -np 3 --load-mode none --reasoning on --reasoning-effort medium --reasoning-budget 4096 --spec-type draft-mtp --spec-draft-n-max 3 --temp 0.6 --top-p 0.95 --top-k 20 --min-p 0
 --jinja --metrics
 ",velocidad,"{""host"": ""<lan-ip>"", ""corpus"": ""106ca58"", ""imagen"": ""ghcr.io/nathanw1014/strix-halo-llamacpp@sha256:ad4eaf7e8ec61dc341b82b85c9d1a9feb79d1d016937be4862b275cc7bf3768a"", ""vecinos"": [""fast/fast""], ""intrusos"": [], ""contaminada"": false}",d18a8c43ec8468a6
+521,2026-12-09 18:07:03.56208+00,395,qwen4-35b-a3b-ud-q6-k,lcpp-f0347f45,vulkan,,llama.cpp,ghcr.io/ggml-org/llama.cpp@sha256:ad33cc91a3d9b43b2dcc15beeab85801dfcba30520bd4666133aad5bc0f1cea3,"/srv/395/runtime/bin/admitir-carga.sh lcpp 36 12 podman run --rm --replace --name ls-lcpp --network host --device /dev/kfd --device /dev/dri --group-add keep-groups --security-opt label=disable -v /srv/395/models:/models:ro --entrypoint """" ghcr.io/ggml-org/llama.cpp@sha256:ad33cc91a3d9b43b2dcc15beeab85801dfcba30520bd4666133aad5bc0f1cea3 /app/llama-server -m /models/UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf --host 127.0.0.1 --port 18221 -ngl 999 -c 32768 -ub 2048 -fa on -np 1 --load-mode none --reasoning on --reasoning-effort low --reasoning-budget 4096 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 --chat-template-file /models/templates/qwen4-exp.jinja --jinja --metrics",,32768,none,,"banco unico v1 (core/banco.py): peticion a la instancia del slot, parametros de produccion, seed por caso, max_tokens 16384",banco,,ok,,"{""fa"": true, ""np"": 1, ""ub"": 2048, ""ctx"": 32768, ""modo"": ""chat"", ""extra"": ""--load-mode none --reasoning on --reasoning-effort low --reasoning-budget 4096 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 --chat-template-file /models/templates/qwen4-exp.jinja"", ""jinja"": true, ""metrics"": true}",2,,lcpp,f0347f457cf028b3,"/srv/395/runtime/bin/admitir-carga.sh lcpp 36 12
+podman run --rm --replace --name ls-lcpp
+--network host
+--device /dev/kfd --device /dev/dri --group-add keep-groups
+--security-opt label=disable
+-v /srv/395/models:/models:ro
+--entrypoint """"
+ghcr.io/ggml-org/llama.cpp@sha256:ad33cc91a3d9b43b2dcc15beeab85801dfcba30520bd4666133aad5bc0f1cea3
+/app/llama-server
+-m /models/UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf
+--host 127.0.0.1 --port 18221
+-ngl 999 -c 32768 -ub 2048
+-fa on -np 1 --load-mode none --reasoning on --reasoning-effort low --reasoning-budget 4096 --temp 1.0 --top-p 0.95 --top-k 20 --min-p 0.0 --chat-template-file /models/templates/qwen4-exp.jinja
+--jinja --metrics
+",velocidad,"{""host"": ""<lan-ip>"", ""corpus"": ""106ca58"", ""imagen"": ""ghcr.io/ggml-org/llama.cpp@sha256:ad33cc91a3d9b43b2dcc15beeab85801dfcba30520bd4666133aad5bc0f1cea3"", ""vecinos"": [""coder/coder"", ""imagen/imagen""], ""intrusos"": [], ""contaminada"": false}",f0347f457cf028b3

@@ -1,4 +1,4 @@
-<p align="center"><img src="images/hero.webp" alt="strix-halo-lab: local AI on one mini PC, measured. 55 models, 481 runs, 128 GB unified memory, 85 W, up to 115 tokens per second" width="100%"></p>
+<p align="center"><img src="images/hero.webp" alt="strix-halo-lab: local AI on one mini PC, measured. 56 models, 482 runs, 128 GB unified memory, 85 W, up to 115 tokens per second" width="100%"></p>
 
 **If you decide**
 - One 128 GB mini PC runs 30-80B parameter models offline, writing a 500-word answer in about 6 seconds.
@@ -15,9 +15,9 @@ The newest model in the lab, now its default. On the Halogen engine in 4 bits wi
 
 ## Leaderboard
 
-![Leaderboard: generation speed of 9 models on a Strix Halo](images/leaderboard.webp)
+![Leaderboard: generation speed of 10 models on a Strix Halo](images/leaderboard.webp)
 
-Mixture-of-experts (MoE) models read only ~3B of their parameters for each new token, so they top the table. The dense 27B models read all 27B every time and land at the bottom.
+Mixture-of-experts (MoE) models read only ~3B of their parameters for each new token, so they top the table. The dense 27B models read all 27B every time and land at the bottom. Qwen4 35B-A3B sits sixth on purpose: this row is the stock llama.cpp engine, 6 bits and no draft, at 47 tok/s. The same model on Halogen in 4 bits with its draft writes 115 (above): engine, bits and draft together are worth about 2.5×.
 
 ## Findings
 

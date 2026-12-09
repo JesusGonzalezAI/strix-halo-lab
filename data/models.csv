@@ -58,3 +58,4 @@ served-hflint,,,,,,"checkpoint propio .hgn (formato Peonist) ht43: expertos en m
 served-fastd,,,,,,Q4_K_M,,f,,,Ling-3.0-tiny-Q4_K_M.gguf,,2026-11-20 00:56:29.203793+00
 served-calib,,,,,,Q8_0,,f,,,CalibForge-35B-A3B-v2.Q8_0.gguf,,2026-11-24 00:18:34.967839+00
 served-swift27,,,,,,,,t,,,Swift-1.5-Qwen3.8-27B-MTP.i1-Q6_K.gguf,,2026-11-28 08:34:36.044112+00
+qwen4-35b-a3b-ud-q6-k,Qwen4-35B-A3B UD-Q6_K,qwen4,MoE 35B-A3B,35,3,"Unsloth Dynamic Q6_K (2 ficheros, 50,9 GB en disco)",50.947,t,,,UD-Q6_K/Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf,,2026-12-09 18:12:42+00
