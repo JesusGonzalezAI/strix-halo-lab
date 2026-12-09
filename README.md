@@ -1,11 +1,17 @@
-<p align="center"><img src="images/hero.webp" alt="strix-halo-lab: local AI on one mini PC, measured. 55 models, 481 runs, 128 GB unified memory, 85 W, up to 102 tokens per second" width="100%"></p>
+<p align="center"><img src="images/hero.webp" alt="strix-halo-lab: local AI on one mini PC, measured. 55 models, 481 runs, 128 GB unified memory, 85 W, up to 115 tokens per second" width="100%"></p>
 
 **If you decide**
-- One 128 GB mini PC runs 30-80B parameter models offline, writing a 500-word answer in about 8 seconds.
+- One 128 GB mini PC runs 30-80B parameter models offline, writing a 500-word answer in about 6 seconds.
 - The right model type matters more than its size: mixture-of-experts models write about 4× faster than dense ones.
 - A speed number without its workload is marketing. Every number here comes with its source and conditions.
 
-**If you build**: start with the [leaderboard](#leaderboard), the [three findings](#findings) and the [measurement rules](#measurement-rules). The raw data is in [`data/`](data/) with its [dictionary](data/README.md).
+**If you build**: start with [what's new](#new-qwen4-35b-a3b), the [leaderboard](#leaderboard), the [three findings](#findings) and the [measurement rules](#measurement-rules). The raw data is in [`data/`](data/) with its [dictionary](data/README.md).
+
+## New: Qwen4 35B-A3B
+
+![Qwen4 35B-A3B: 115 tokens per second and 54 GB to spare](images/qwen4.webp)
+
+The newest model in the lab, now its default. On the Halogen engine in 4 bits with a draft it writes at 115 tok/s, 1.7× the previous 6-bit setup, and leaves three times more memory free for other models. These are probe runs from the lab log; they will join `data/` with the next export.
 
 ## Leaderboard
 
