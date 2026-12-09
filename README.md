@@ -5,7 +5,7 @@
 - The right model type matters more than its size: mixture-of-experts models write about 4× faster than dense ones.
 - A speed number without its workload is marketing. Every number here comes with its source and conditions.
 
-**If you build**: start with [what's new](#new-qwen4-35b-a3b), the [leaderboard](#leaderboard), the [three findings](#findings) and the [measurement rules](#measurement-rules). The raw data is in [`data/`](data/) with its [dictionary](data/README.md).
+**If you build**: start with [what's new](#new-qwen4-35b-a3b), the [leaderboard](#leaderboard), the [four findings](#findings) and the [measurement rules](#measurement-rules). The raw data is in [`data/`](data/) with its [dictionary](data/README.md).
 
 ## New: Qwen4 35B-A3B
 
@@ -32,6 +32,10 @@ Mixture-of-experts (MoE) models read only ~3B of their parameters for each new t
 ![A 40-page document barely slows it down](images/long-context.webp)
 
 **3. Long context is usable.** With ~25,000 tokens already in the conversation, about a 40-page report, writing slows by only 13-14%.
+
+![Same model, three engines: up to 1.6 times apart](images/engines.webp)
+
+**4. The engine matters as much as the model.** Qwen3.8-Flash-Next, the largest model in the lab at ~100 GB, read from the very same files by two engines on the same day: 44.2 against 30.2 tok/s. With its own format, Halogen reached 48.4 tok/s. It is not in the leaderboard because it was always measured with long context or a draft.
 
 ## The control panel
 
