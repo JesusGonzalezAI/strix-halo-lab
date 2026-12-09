@@ -5,7 +5,7 @@
 - The right model type matters more than its size: mixture-of-experts models write about 4× faster than dense ones.
 - A speed number without its workload is marketing. Every number here comes with its source and conditions.
 
-**If you build**: start with [what's new](#new-qwen4-35b-a3b), the [leaderboard](#leaderboard), the [four findings](#findings) and the [measurement rules](#measurement-rules). The raw data is in [`data/`](data/) with its [dictionary](data/README.md).
+**If you build**: start with [what's new](#new-qwen4-35b-a3b), the [leaderboard](#leaderboard), the [five findings](#findings) and the [measurement rules](#measurement-rules). The raw data is in [`data/`](data/) with its [dictionary](data/README.md).
 
 ## New: Qwen4 35B-A3B
 
@@ -36,6 +36,16 @@ Mixture-of-experts (MoE) models read only ~3B of their parameters for each new t
 ![Same model, three engines: up to 1.6 times apart](images/engines.webp)
 
 **4. The engine matters as much as the model.** Qwen3.8-Flash-Next, the largest model in the lab at ~100 GB, read from the very same files by two engines on the same day: 44.2 against 30.2 tok/s. With its own format, Halogen reached 48.4 tok/s. It is not in the leaderboard because it was always measured with long context or a draft.
+
+![An hour of speech transcribed in about 2.5 minutes](images/voice.webp)
+
+**5. Speech to text is a solved problem locally.** Whisper large-v3-turbo on the Strix Halo iGPU (whisper.cpp with Vulkan) transcribes about 26 minutes of audio per minute: a 104-minute podcast took about 4 minutes, against about 1.5 hours on a CPU-only server. The NPU of a laptop reaches a similar speed, about 0.4 s per 10 s of speech.
+
+## How the lab is organized
+
+![Four models share one machine: coder, decider, fast and image, with search models on a second mini PC](images/stack.webp)
+
+One machine keeps several models loaded at once, each with one job: a big `coder` that writes code and reasons, a small `decider` that acts as a yes/no judge, a tiny `fast` that summarizes tool output and compacts the context of coding agents so the big model does not spend minutes on it, and an image generator. Semantic search (embeddings and a reranker) runs on the iGPU of a second mini PC, so it never competes for memory. Before a question reaches a model, a filter keeps only the tool groups that match it. The servers that connect the agents to personal data are not published.
 
 ## The control panel
 
